@@ -1678,6 +1678,92 @@ Une signature olfactive riche, fruitée et persistante 🥭🌿💫`,
                     badgeText: 'Top Qualité',
                     products: [
                         {
+                            id: '👑🔥 MEEK MILL 🏍️ 🔥👑',
+                            flag: '🇲🇦',
+                            name: '👑🔥 MEEK MILL 🏍️ 🔥👑',
+                            farm: '🌾 No Farm 🌾',
+                            promoEligible: true,
+                            type: '120U PREMIUM 🛖',
+                            image: 'ProductMM.jpg',
+                            images:[ 'ProductMM1.jpg'],
+                            video: 'VideoMM.mov',
+                            description: `🚨💎⛽️ NEW DROP — PISTACHIO.420 ⛽️💎🚨
+
+👑🔥 FILTRED 120u 🔥👑
+
+💎 LE GAS EST À L’HONNEUR ! 💎
+
+⛽️🔥 PROFIL AROMATIQUE — FULL GAS 🔥⛽️
+
+Un profil qui mise sur le caractère, avec des notes gazeuses intenses, profondes et une touche terreuse qui vient compléter cette signature aromatique. 🌪️🌿
+
+💨 CÔTÉ TERPS, ÇA ANNONCE LA COULEUR ! ⛽️
+
+🏆 TEXTURE & ASPECT 💎
+
+🟤 Une plaque compacte et homogène, avec une belle finition extérieure et une découpe nette. ✨
+
+💎 FILTRED 120u — UNE SÉLECTION QUI A DU CARACTÈRE ! 👑
+
+🏍️⛽️ MEEK MILL — LE GAS COMME SIGNATURE ! ⛽️🏍️
+
+💚🌰 PISTACHIO.420 — L’AMOUR DU GOÛT DEPUIS 2019. 🌰💚`,
+                            tarifs: [
+                                { weight: '10g', price: 70.00 },
+                                { weight: '25g', price: 160.00 },
+                                { weight: '50g', price: 250.00 },
+                                { weight: '100g', price: 420.00 },
+                                { weight: '500g', price: 2000.00 },
+                            ]
+                        },
+                        {
+                            id: '👻🔥 GHOST 🔥👻',
+                            flag: '🇲🇦',
+                            name: '👻🔥 GHOST 🔥👻',
+                            farm: '🌾 No Farm 🌾',
+                            promoEligible: true,
+                            type: '120U PREMIUM 🛖',
+                            image: 'ProductGO.jpg',
+                            images:[ 'ProductGO1.jpg'],
+                            video: 'VideoGO.mov',
+                            description: `🚨💎🍬 NEW DROP — PISTACHIO.420 🍬💎🚨
+
+👻🔥 FILTRED 120u 🔥👻
+
+💎 LE ZKITTLEZ EST À L’HONNEUR ! 💎
+
+🌈🍭 PROFIL AROMATIQUE — FULL ZKITTLEZ 🍭🌈
+
+Un profil fruité et gourmand qui met en avant une explosion de notes sucrées, avec une véritable identité aromatique façon bonbons multicolores ! 🍬🍓🍇✨
+
+🌪️🍭 CÔTÉ TERPS — FULL ZKITTLEZ ! 🍭🌪️
+
+🍬 Des notes de bonbons fruités bien sucrés !
+
+🍓 Une douceur intense de fruits rouges !
+
+🍇🍋 Un mélange de fruits mûrs et d’agrumes acidulés !
+
+🌈💨 Une signature aromatique gourmande, douce et persistante !
+
+🏆 TEXTURE & ASPECT 💎
+
+🟤 Une plaque compacte et homogène, avec un extérieur sombre, une belle finition brillante et un marquage travaillé qui lui donne une identité unique ! 👻✨
+
+💎 FILTRED 120u — UNE SÉLECTION QUI SE DÉMARQUE ! 👑
+
+👻🍬 GHOST — L’ESPRIT DU ZKITTLEZ, LE CARACTÈRE DU 120u ! 🌈💎
+
+💚🌰 PISTACHIO.420 — L’AMOUR DU GOÛT DEPUIS 2019. 🌰💚`,
+                            tarifs: [
+                                { weight: '10g', price: 70.00 },
+                                { weight: '25g', price: 160.00 },
+                                { weight: '50g', price: 250.00 },
+                                { weight: '100g', price: 420.00 },
+                                { weight: '500g', price: 2000.00 },
+                            ]
+                        },
+                        {
                             id: '🍪💎 OREOZ',
                             flag: '🇲🇦',
                             name: '🍪💎 OREOZ',
@@ -1696,24 +1782,6 @@ Une signature olfactive riche, fruitée et persistante 🥭🌿💫`,
 💎 Un véritable dessert côté arômes !
 
 📦 Formats 50G / 100G`,
-                            tarifs: [
-                                { weight: '10g', price: 70.00 },
-                                { weight: '25g', price: 160.00 },
-                                { weight: '50g', price: 250.00 },
-                                { weight: '100g', price: 450.00 },
-                                { weight: '500g', price: 2000.00 },
-                            ]
-                        },
-                          {
-                            id: '🍏 Apple Ice ❄️',
-                            flag: '🇲🇦',
-                            name: '🍏 Apple Ice ❄️',
-                            farm: '🌾 No Farm 🌾',
-                            promoEligible: true,
-                            type: '120U PREMIUM 🛖',
-                            image: 'ProductAI.jpg',
-                            video: 'VideoAI.mov',
-                            description: '🔥💎 FILTRES PREMIUM 120U 💎🔥\n 🚀 HARD PRODUCT 🚀\n\n ✨ Saveurs disponibles : ✨\n 🍏 Apple Ice ❄️\n\n ━━━━━━━━━━━━━━━\n\n 💎 Qualité Premium\n 🌿 Terpènes ultra parfumés\n 👃 Odeur incroyable\n 😋 Goût exceptionnel\n 🔥 Une qualité qui fait la différence !\n\n ━━━━━━━━━━━━━━━\n\n ✅ Disponible dès maintenant 📦\n 💰 Prix tout doux 💸\n ⭐ Rapport qualité/prix imbattable ⭐\n\n 🤝 Les frérots ne nous ont pas déçus, la qualité est au rendez-vous ! 💯\n ❤️‍🔥 Que demander de plus ? ❤️‍🔥',                           
                             tarifs: [
                                 { weight: '10g', price: 70.00 },
                                 { weight: '25g', price: 160.00 },
