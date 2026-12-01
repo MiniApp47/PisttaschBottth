@@ -2391,6 +2391,41 @@ Un profil fruité et gourmand qui met en avant une explosion de notes sucrées, 
         // PAS DE FARMS, DIRECTEMENT LES PRODUITS
         products: [
             {
+                id: '💯 PACK 100 💯',
+                flag: '🎁',
+                name: '💯 PACK 100 💯',
+                farm: '🚨 MEGA PACK 2026 📅',
+                promoEligible: false, // En général pas de code promo sur les packs déjà remisés
+                type: 'Pack',
+                image: 'ProductPack.jpg', // L'image du pack
+                video: '', // Tu peux mettre une vidéo de l'ensemble si tu as
+
+                // Choix autorisés UNIQUEMENT pour le PACK 100
+                packSelections: [
+                    {
+                        label: '5g : Cali US 🇺🇸',
+                        categoryType: 'CALI USA 🇺🇸',
+                        excludeNames: ['ZOY', 'SNOOP']
+                    },
+                    {
+                        label: '5g : Frozen Premium ❄️',
+                        categoryType: 'FROZEN PREMIUM ❄️',
+                        excludeOlives: true
+                    },
+                    {
+                        label: '5g : 120u Filtred 🛖',
+                        categoryType: '120U PREMIUM 🛖'
+                    }
+                ],
+
+                // Description du pack
+                description: 'Choisis 1 produit de 5g dans chaque sélection ci-dessous.',
+
+                tarifs: [
+                    { weight: 'LE PACK 📦', price: 100.00 },
+                ]
+            },
+            {
                 id: '🌟 PACK 150 🌟',
                 flag: '🎁',
                 name: '🌟 PACK 150 🌟',
@@ -3028,16 +3063,88 @@ function renderProductListSimple(categoryId) {
     
         // --- 2. LE RESTE (OPTIONS, DESCRIPTION, TARIFS) ---
 
-        // --- GESTION DU CONTENU PACK (Liens internes) ---
+        // --- GESTION DU CONTENU PACK ---
     let packLinksHTML = '';
-    if (product.packContents && product.packContents.length > 0) {
+
+    // PACK 100 : listes de sélection avec restrictions
+    if (product.packSelections && product.packSelections.length > 0) {
+        const allProducts = [];
+        appData.forEach(category => {
+            if (category.products) allProducts.push(...category.products);
+            if (category.farms) {
+                category.farms.forEach(farm => {
+                    if (farm.products) allProducts.push(...farm.products);
+                });
+            }
+        });
+
+        const isOliveProduct = (p) => {
+            const tarifsText = (p.tarifs || []).map(t => t.weight || '').join(' ');
+            const searchable = `${p.id || ''} ${p.name || ''} ${p.description || ''} ${tarifsText}`.toUpperCase();
+            return searchable.includes('🫒') || searchable.includes('OLIVE');
+        };
+
+        const selectors = product.packSelections.map((selection, index) => {
+            let eligibleProducts = allProducts.filter(p => p.type === selection.categoryType);
+
+            if (selection.excludeOlives) {
+                eligibleProducts = eligibleProducts.filter(p => !isOliveProduct(p));
+            }
+
+            if (selection.excludeNames && selection.excludeNames.length > 0) {
+                eligibleProducts = eligibleProducts.filter(p => {
+                    const searchable = `${p.id || ''} ${p.name || ''}`.toUpperCase();
+                    return !selection.excludeNames.some(excluded =>
+                        searchable.includes(String(excluded).toUpperCase())
+                    );
+                });
+            }
+
+            eligibleProducts.sort((a, b) => (a.name || '').localeCompare(b.name || '', 'fr'));
+
+            const optionsHTML = eligibleProducts.map(p =>
+                `<option value="${p.id}">${p.name}</option>`
+            ).join('');
+
+            return `
+                <div style="margin-bottom:14px;">
+                    <label style="display:block;color:#fff;font-weight:700;margin-bottom:7px;">
+                        ${selection.label}
+                    </label>
+                    <select class="pack-choice-select"
+                            data-pack-choice-index="${index}"
+                            data-pack-choice-label="${selection.label}"
+                            style="width:100%;padding:12px;border-radius:10px;background:#2c2c2e;color:#fff;border:1px solid #b713ff;">
+                        <option value="">— Sélectionner —</option>
+                        ${optionsHTML}
+                    </select>
+                </div>
+            `;
+        }).join('');
+
+        packLinksHTML = `
+            <div class="pack-content-container">
+                <div style="color:#8e8e93;font-size:0.9rem;margin-bottom:12px;">
+                    📦 CHOISIS LES 3 PRODUITS DU PACK :
+                </div>
+                ${selectors}
+                <div style="font-size:0.78rem;color:#8e8e93;line-height:1.4;margin-top:8px;">
+                    ✅ 120u Filtred uniquement<br>
+                    ✅ Frozen Premium hors olives 🫒<br>
+                    ✅ Cali US hors ZOY et Uncle Snoop
+                </div>
+            </div>
+        `;
+    }
+    // Les autres packs gardent leur fonctionnement actuel
+    else if (product.packContents && product.packContents.length > 0) {
         const links = product.packContents.map(item => `
             <div class="pack-item-btn" data-target-id="${item.targetId}">
                 <span>${item.name}</span>
                 <span class="pack-arrow">›</span>
             </div>
         `).join('');
-        
+
         packLinksHTML = `
             <div class="pack-content-container">
                 <div style="color:#8e8e93; font-size:0.9rem; margin-bottom:5px;">📦 CONTENU DU PACK :</div>
@@ -3726,16 +3833,36 @@ function renderProductListSimple(categoryId) {
 
             let selectedVariant = null;
 
-            // CAS 1 : Nouveau système (Boutons JARs)
-            const activeVariantBtn = document.querySelector('.variant-btn.active');
-            if (activeVariantBtn) {
-                selectedVariant = activeVariantBtn.dataset.name;
+            // CAS SPÉCIAL : PACK 100 avec 3 sélections obligatoires
+            const currentProduct = getProductById(btn.dataset.productId);
+            const packChoiceSelects = document.querySelectorAll('.pack-choice-select');
+
+            if (currentProduct && currentProduct.packSelections && packChoiceSelects.length > 0) {
+                const missingChoice = Array.from(packChoiceSelects).some(select => !select.value);
+
+                if (missingChoice) {
+                    showNotification('⚠️ Choisis les 3 produits du Pack 100.');
+                    return;
+                }
+
+                selectedVariant = Array.from(packChoiceSelects).map(select => {
+                    const label = select.dataset.packChoiceLabel || 'Choix';
+                    const selectedText = select.options[select.selectedIndex].text;
+                    return `${label} : ${selectedText}`;
+                }).join(' | ');
             }
-            // CAS 2 : Ancien système (Select) - Fallback
             else {
-                const variantSelect = document.getElementById('product-variant-select');
-                if (variantSelect) {
-                    selectedVariant = variantSelect.value;
+                // CAS 1 : Boutons JARs
+                const activeVariantBtn = document.querySelector('.variant-btn.active');
+                if (activeVariantBtn) {
+                    selectedVariant = activeVariantBtn.dataset.name;
+                }
+                // CAS 2 : Select classique
+                else {
+                    const variantSelect = document.getElementById('product-variant-select');
+                    if (variantSelect) {
+                        selectedVariant = variantSelect.value;
+                    }
                 }
             }
 
