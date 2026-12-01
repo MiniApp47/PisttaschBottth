@@ -1678,6 +1678,54 @@ Une signature olfactive riche, fruitée et persistante 🥭🌿💫`,
                     badgeText: 'Top Qualité',
                     products: [
                         {
+                            id: '🍎🔥 APPLE RUNTZ 🔥🍎',
+                            flag: '🇲🇦',
+                            name: '🍎🔥 APPLE RUNTZ 🔥🍎',
+                            farm: '🌾 No Farm 🌾',
+                            promoEligible: true,
+                            type: '120U PREMIUM 🛖',
+                            image: 'ProductAR.jpg',
+                            images:[ 'ProductAR2.jpg'],
+                            video: 'VideoAR.mov',
+                            description: `🚨💎🍎 NEW DROP — PISTACHIO.420 🍎💎🚨
+
+🍎🔥 APPLE RUNTZ — FILTRED 120u 🔥🍎
+
+💎 FULLTERPENES 💎
+
+🍏🍬 PROFIL AROMATIQUE — APPLE RUNTZ 🍬🍏
+
+Un univers aromatique fruité et gourmand, autour de la pomme et de la signature sucrée du Runtz ! 🍎🌈
+
+🌪️🍬 CÔTÉ TERPS — FULL RUNTZ ! 🍬🌪️
+
+🍭 Des notes sucrées rappelant les bonbons fruités !
+
+🍎 Une touche de pomme légèrement acidulée !
+
+🍇 Un mélange de nuances fruitées et gourmandes !
+
+🌈💨 Une signature aromatique dans l’esprit du Runtz, à la fois douce et fruitée !
+
+🏆 TEXTURE & ASPECT 💎
+
+🟤 Une plaque compacte à la couleur brun doré, accompagnée d’un marquage holographique rouge et violet à l’effigie de l’Apple Runtz ! 🍎✨
+
+🍎🍬 APPLE RUNTZ — ENTRE DOUCEUR FRUITÉE ET CARACTÈRE ACIDULÉ !
+
+
+💚🌰 PISTACHIO.420 — L’AMOUR DU GOÛT DEPUIS 2019. 🌰💚
+
+👑 On ne suit pas la tendance, on la crée. 😎`,
+                            tarifs: [
+                                { weight: '10g', price: 70.00 },
+                                { weight: '25g', price: 160.00 },
+                                { weight: '50g', price: 250.00 },
+                                { weight: '100g', price: 420.00 },
+                                { weight: '500g', price: 2000.00 },
+                            ]
+                        },
+                        {
                             id: '👑🔥 MEEK MILL 🏍️ 🔥👑',
                             flag: '🇲🇦',
                             name: '👑🔥 MEEK MILL 🏍️ 🔥👑',
