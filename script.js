@@ -2391,9 +2391,9 @@ Un profil fruité et gourmand qui met en avant une explosion de notes sucrées, 
         // PAS DE FARMS, DIRECTEMENT LES PRODUITS
         products: [
             {
-                id: '💯 PACK 100 💯',
+                id: '3x3 pack 100💶',
                 flag: '🎁',
-                name: '💯 PACK 100 💯',
+                name: '3x3 pack 100💶',
                 farm: '🚨 MEGA PACK 2026 📅',
                 promoEligible: false, // En général pas de code promo sur les packs déjà remisés
                 type: 'Pack',
