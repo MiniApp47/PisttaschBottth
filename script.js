@@ -1411,6 +1411,51 @@ Une matière bien travaillée, sèche au toucher mais avec ce côté crémeux qu
                     badgeText: 'Saison 2026',
                     products: [
                         {
+                            id: '🍇⛽️ GRAPPE GAS ⛽️🍇',
+                            flag: '🇲🇦',
+                            name: '🍇⛽️ GRAPPE GAS ⛽️🍇',
+                            farm: '💎 THERPS INDUSTRY 💎',
+                            promoEligible: true,
+                            type: 'STATIC MOROCCO 🇲🇦',
+                            image: 'ProductGS.jpg',
+                            images: ['ProductGS1.jpg'],
+                            video: 'VideoGS.mp4',
+                            description: `🍇⛽️ DOUBLE STATIC — GRAPPE GAS ⛽️🍇
+
+💎 FARM : THERPS INDUSTRY 💎
+🧬 2X STATIC SIFT
+
+✨ Entre finesse aromatique et précision du savoir-faire, une rencontre entre l’univers fruité du raisin et le caractère brut du Gas. ✨
+
+🍇 PROFIL AROMATIQUE — GRAPPE & GAS ⛽️
+
+Une identité aromatique autour de deux univers bien distincts :
+
+🍇 Des nuances fruitées rappelant le raisin mûr.
+🍬 Une dimension sucrée et gourmande.
+⛽️ Des notes gazeuses au caractère prononcé.
+🌪️ Un contraste entre douceur fruitée et intensité aromatique.
+
+🧬 TERPÈNES & CURING 🧬
+
+Le curing, également appelé affinage, joue un rôle essentiel dans l’évolution du profil aromatique.
+
+💎 Préservation des composés aromatiques.
+🍇 Évolution des nuances fruitées.
+⛽️ Expression du caractère gazeux.
+🧪 Équilibre entre texture et complexité aromatique.
+
+
+✍️ PISTACHIO.420 💚
+« L’amour du goût, la passion du détail. »`,
+                            tarifs: [
+                                { weight: '5g', price: 80.00 },
+                                { weight: '10g', price: 150.00 },
+                                { weight: '25g', price: 300.00 },
+                                { weight: '50g', price: 480.00 },
+                            ]
+                        },
+                        {
                             id: '🍊🍨 PURPLE ICE CREAM TANGIE',
                             flag: '🇲🇦',
                             name: '🍊🍨 PURPLE ICE CREAM TANGIE',
