@@ -737,6 +737,149 @@ document.addEventListener('DOMContentLoaded', function () {
                     badgeText: 'Terps',
                     products: [
                         {
+                            id: '🌈 RUNTZ',
+                            flag: '🇺🇸',
+                            name: '🌈 RUNTZ',
+                            farm: '💎 MELT MOB 💎',
+                            promoEligible: true,
+                            type: 'FROZEN PREMIUM ❄️',
+                            image: 'ProductRTZ.jpg',
+                            images: ['ProductRTZ1.jpg'],
+                            video: 'VideoRTZ.mp4',
+                            description: `👑 PREMIUM FROZEN COLLECTION 👑
+
+🏆 Farm : MELT MOB
+❄️ Catégorie : FRESH FROZEN
+🌈 Strain : RUNTZ
+⚖️ Format : 50G
+
+🧬 SIGNATURE TERPÉNIQUE — RUNTZ 🧬
+
+Un bouquet aromatique associant des nuances fruitées, sucrées et crémeuses, ponctuées d’une subtile touche gazeuse.
+
+🍬 Notes caractéristiques de bonbons fruités.
+🍓 Nuances gourmandes de fruits rouges.
+🍦 Fond aromatique doux et crémeux.
+⛽️ Touche gas contrastant avec la douceur fruitée.
+🌈 Une identité aromatique caractéristique de la Runtz.
+
+
+⏳ CURING & MATURATION ⏳
+
+Une étape déterminante dans l’évolution de la texture, du bouquet aromatique et de son équilibre.
+
+💎 Évolution de la structure.
+🌡️ Développement des nuances aromatiques.
+🧬 Équilibre du profil terpénique.
+
+🔬 ASPECT & TEXTURE 🔬
+
+▪️ Texture dense et compacte.
+▪️ Aspect extérieur sombre et brillant.
+▪️ Signature aromatique fruitée et crémeuse.
+
+💚 PISTACHIO.420 — L’AMOUR DU GOÛT.`,
+                            tarifs: [
+                                { weight: '10g', price: 130.00 },
+                                { weight: '25g', price: 230.00 },
+                                { weight: '50g', price: 400.00 },
+                                { weight: '100g', price: 750.00 },
+                            ]
+                        },
+                        {
+                            id: '🌋💎 LAVA CAKE 💎🌋',
+                            flag: '🇺🇸',
+                            name: '🌋💎 LAVA CAKE 💎🌋',
+                            farm: '🧊💎 THERPS INDUSTRY 💎🧊',
+                            promoEligible: true,
+                            type: 'FROZEN PREMIUM ❄️',
+                            image: 'ProductLVC.jpg',
+                            images: ['ProductLVC1.jpg'],
+                            video: 'VideoLVC.mp4',
+                            description: `👑 ÉDITION LIMITÉE FIN D’ANNÉE 👑
+
+🏭 FARM : THERPS INDUSTRY
+🫒 Format : 10G
+🥶 Catégorie : Frozen
+🧬 Strain : LAVA CAKE
+
+🍫🌋 PROFIL AROMATIQUE — GOURMAND & GASEUX
+
+Un profil aromatique associant des nuances pâtissières et sucrées à un caractère gazeux plus profond. 🍰⛽️
+
+🌪️ CÔTÉ TERPÈNES 🌪️
+
+🍰 Des notes gourmandes de gâteau.
+🍫 Des nuances chocolatées et pâtissières.
+🍬 Une dominante douce et sucrée.
+⛽️ Une touche de gas qui contraste avec les notes gourmandes.
+
+💎 TEXTURE & CURING 💎
+
+🥶 Texture annoncée sèche et pétante.
+🍯 Intérieur doré à l’aspect cristallisé.
+🧬 Le curing joue un rôle essentiel dans la préservation des composés aromatiques.
+
+👑💚 𝑷𝑰𝑺𝑻𝑨𝑪𝑯𝑰𝑶.𝟒𝟐𝟎 💚👑
+🌍 𝑻𝒉𝒆 𝑻𝒆𝒓𝒑𝒆𝒏𝒆 𝑪𝒖𝒍𝒕𝒖𝒓𝒆.
+💎 𝑳𝒂 𝒑𝒂𝒔𝒔𝒊𝒐𝒏 𝒅𝒖 𝒑𝒓𝒐𝒇𝒊𝒍 𝒂𝒓𝒐𝒎𝒂𝒕𝒊𝒒𝒖𝒆.`,
+                            tarifs: [
+                                { weight: '10g', price: 130.00 },
+                                { weight: '25g', price: 230.00 },
+                                { weight: '50g', price: 400.00 },
+                                { weight: '100g', price: 750.00 },
+                            ]
+                        },
+                        {
+                            id: '👑💎 GOLD24 💎👑',
+                            flag: '🇺🇸',
+                            name: '👑💎 GOLD24 💎👑',
+                            farm: '🧊💎 THERPS INDUSTRY 💎🧊',
+                            promoEligible: true,
+                            type: 'FROZEN PREMIUM ❄️',
+                            image: 'ProductGD.jpg',
+                            images: ['ProductGD1.jpg'],
+                            video: 'VideoGD.mp4',
+                            description: `🏆 ÉDITION LIMITÉE FIN D’ANNÉE 🏆
+
+🏭 FARM : THERPS INDUSTRY
+🫒 Format : 10G
+🥶 Catégorie : Frozen
+🧬 Strain : GOLD24
+
+🌴🍯 PROFIL AROMATIQUE — EXOTIQUE & GASEUX
+
+Un profil aromatique associant des nuances exotiques à un caractère riche, profond et gazeux. 🌴⛽️
+
+🌪️ CÔTÉ TERPÈNES 🌪️
+
+🌴 Des nuances aromatiques exotiques.
+🍯 Un caractère riche et chaleureux.
+⛽️ Une dominante gazeuse.
+💎 Un profil associant profondeur et complexité aromatique.
+
+🧊 TEXTURE & CURING 🧊
+
+🥶 Texture annoncée sèche et pétante.
+🍯 Intérieur doré à l’aspect cristallisé.
+✨ Aspect ambré aux reflets couleur miel.
+🧬 Le curing joue un rôle essentiel dans la préservation des terpènes et de l’identité aromatique.
+
+🔬 Profil aromatique indicatif, concentration en terpènes et qualité du curing à confirmer par une analyse du lot.
+
+━━━━━━━━━━━━━━━━━━
+👑💚 𝑷𝑰𝑺𝑻𝑨𝑪𝑯𝑰𝑶.𝟒𝟐𝟎 💚👑
+
+🌍 𝑻𝒉𝒆 𝑻𝒆𝒓𝒑𝒆𝒏𝒆 𝑪𝒖𝒍𝒕𝒖𝒓𝒆.
+💎 𝑳𝒂 𝒑𝒂𝒔𝒔𝒊𝒐𝒏 𝒅𝒖 𝒑𝒓𝒐𝒇𝒊𝒍 𝒂𝒓𝒐𝒎𝒂𝒕𝒊𝒒𝒖𝒆.`,
+                            tarifs: [
+                                { weight: '10g', price: 130.00 },
+                                { weight: '25g', price: 230.00 },
+                                { weight: '50g', price: 400.00 },
+                                { weight: '100g', price: 750.00 },
+                            ]
+                        },
+                        {
                             id: '🍁🖤 BLACK MAPLE',
                             flag: '🇺🇸',
                             name: '🍁🖤 BLACK MAPLE',
@@ -1005,7 +1148,7 @@ Le travail est terminé… reste plus qu’à déguster 😮‍💨💎
                                 { weight: '2 olives', price: 250.00 },
                             ]
                         }, */
-                          {
+                         /*  {
                             id: '🤍🍮 PANNACOTA 🍮🤍',
                             flag: '🇺🇸',
                             name: '🤍🍮 PANNACOTA 🍮🤍',
@@ -1040,7 +1183,7 @@ Tout est prêt… reste plus qu’à déguster 🫒✨
                                 { weight: '1 olive', price: 130.00 },
                                 { weight: '2 olives', price: 250.00 },
                             ]
-                        },
+                        }, */
                                /* {
                             id: '⛽🍇 FRAPPE GAZ 🍇⛽',
                             flag: '🇺🇸',
@@ -1127,7 +1270,7 @@ Une matière bien travaillée, sèche au toucher mais avec ce côté crémeux qu
                                 { weight: '10 olive', price: 780.00 },
                             ]
                         }, */
-                        {
+                       /*  {
                             id: '🥣 Cereal Milk',
                             flag: '🇺🇸',
                             name: '🥣 Cereal Milk',
@@ -1142,7 +1285,7 @@ Une matière bien travaillée, sèche au toucher mais avec ce côté crémeux qu
                                 { weight: '10g', price: 150.00 },
                                 { weight: '25g', price: 350.00 },
                             ]
-                        },
+                        }, */
                         /* {
                             id: 'Olive 🫒',
                             flag: '🇲🇦',
@@ -2448,23 +2591,23 @@ Un profil fruité et gourmand qui met en avant une explosion de notes sucrées, 
                 // Choix autorisés UNIQUEMENT pour le PACK 100
                 packSelections: [
                     {
-                        label: '5g : Cali US 🇺🇸',
+                        label: '3g : Cali US 🇺🇸',
                         categoryType: 'CALI USA 🇺🇸',
                         excludeNames: ['ZOY', 'SNOOP']
                     },
                     {
-                        label: '5g : Frozen Premium ❄️',
+                        label: '3g : Frozen Premium ❄️',
                         categoryType: 'FROZEN PREMIUM ❄️',
                         excludeOlives: true
                     },
                     {
-                        label: '5g : 120u Filtred 🛖',
+                        label: '3g : 120u Filtred 🛖',
                         categoryType: '120U PREMIUM 🛖'
                     }
                 ],
 
                 // Description du pack
-                description: 'Choisis 1 produit de 5g dans chaque sélection ci-dessous.',
+                description: 'Choisis 1 produit de 3g dans chaque sélection ci-dessous.',
 
                 tarifs: [
                     { weight: 'LE PACK 📦', price: 100.00 },
