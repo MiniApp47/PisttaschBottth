@@ -990,19 +990,18 @@
         .image-modal { display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.9); align-items: center; justify-content: center; }
         .modal-content { max-width: 90%; max-height: 90%; border-radius: 10px; }
         .close-modal { position: absolute; top: 20px; right: 30px; color: white; font-size: 40px; font-weight: bold; cursor: pointer; }
-
-
         /* ==========================================================
-           🎃 HALLOWEEN 2026 — DÉCORATION SAISONNIÈRE LÉGÈRE
+           🎄 NOËL 2026 — THÈME SAISONNIER PISTACHIO
            ========================================================== */
         :root {
-            --halloween-orange: #ff7a00;
-            --halloween-purple: #8a2be2;
-            --halloween-deep: #140c16;
-            --halloween-glow: rgba(255, 122, 0, 0.55);
+            --noel-red: #b91c2c;
+            --noel-green: #0d5c3b;
+            --noel-deep-green: #082f24;
+            --noel-gold: #f3cf72;
+            --noel-snow: #f7fbff;
         }
 
-        /* Léger voile sombre / violet sans masquer le fond existant */
+        /* Ambiance générale Noël sans masquer le fond existant */
         body::before {
             content: '';
             position: fixed;
@@ -1010,141 +1009,199 @@
             pointer-events: none;
             z-index: 0;
             background:
-                radial-gradient(circle at 15% 15%, rgba(255, 122, 0, 0.09), transparent 26%),
-                radial-gradient(circle at 85% 28%, rgba(138, 43, 226, 0.11), transparent 30%),
-                linear-gradient(180deg, rgba(20, 12, 22, 0.05), rgba(20, 12, 22, 0.18));
+                radial-gradient(circle at 15% 12%, rgba(243, 207, 114, 0.12), transparent 25%),
+                radial-gradient(circle at 87% 24%, rgba(185, 28, 44, 0.13), transparent 28%),
+                radial-gradient(circle at 50% 80%, rgba(13, 92, 59, 0.16), transparent 36%),
+                linear-gradient(180deg, rgba(4, 28, 21, 0.05), rgba(4, 28, 21, 0.22));
         }
 
         .page, .bottom-nav, #notification-toast { position: relative; z-index: 2; }
         .bottom-nav { position: fixed; }
 
-        /* Petite bannière Halloween sur l'accueil */
-        .halloween-banner {
+        /* Bannière Noël sur l'accueil */
+        .noel-banner {
             margin: 10px 15px 0;
-            padding: 9px 12px;
+            padding: 10px 12px;
             border-radius: 14px;
             text-align: center;
             font-family: Marker Felt, fantasy;
-            font-size: 0.92rem;
-            letter-spacing: 0.8px;
-            color: #fff3df;
-            background: linear-gradient(100deg, rgba(255,122,0,.80), rgba(93,31,138,.84), rgba(255,122,0,.72));
-            border: 1px solid rgba(255, 166, 77, 0.70);
-            box-shadow: 0 0 14px rgba(255,122,0,.28), inset 0 0 18px rgba(0,0,0,.22);
-            animation: halloweenPulse 3.2s ease-in-out infinite;
+            font-size: 0.94rem;
+            letter-spacing: 0.9px;
+            color: #fffaf0;
+            background:
+                linear-gradient(105deg,
+                    rgba(13, 92, 59, .94) 0%,
+                    rgba(13, 92, 59, .88) 32%,
+                    rgba(185, 28, 44, .90) 68%,
+                    rgba(185, 28, 44, .94) 100%);
+            border: 1px solid rgba(243, 207, 114, 0.85);
+            box-shadow:
+                0 0 16px rgba(243, 207, 114, .22),
+                inset 0 0 18px rgba(255,255,255,.05);
+            animation: noelGlow 3.2s ease-in-out infinite;
         }
 
-        @keyframes halloweenPulse {
-            0%, 100% { box-shadow: 0 0 12px rgba(255,122,0,.24), inset 0 0 18px rgba(0,0,0,.22); }
-            50% { box-shadow: 0 0 22px rgba(255,122,0,.46), 0 0 10px rgba(138,43,226,.35), inset 0 0 18px rgba(0,0,0,.22); }
+        @keyframes noelGlow {
+            0%, 100% {
+                box-shadow: 0 0 12px rgba(243,207,114,.18), inset 0 0 18px rgba(255,255,255,.04);
+            }
+            50% {
+                box-shadow: 0 0 22px rgba(243,207,114,.42), 0 0 11px rgba(13,92,59,.34), inset 0 0 18px rgba(255,255,255,.06);
+            }
         }
 
-        /* Décorations fixes — pointer-events:none pour ne jamais bloquer les boutons */
-        .halloween-decor {
+        /* Décorations fixes — ne bloquent jamais les boutons */
+        .noel-decor {
             position: fixed;
             z-index: 60;
             pointer-events: none;
             user-select: none;
-            filter: drop-shadow(0 3px 8px rgba(0,0,0,.55));
+            filter: drop-shadow(0 3px 8px rgba(0,0,0,.52));
         }
 
-        .halloween-pumpkin-left {
+        .noel-tree-left {
             left: 7px;
             bottom: 76px;
-            font-size: 30px;
-            animation: pumpkinFloat 3.4s ease-in-out infinite;
+            font-size: 31px;
+            animation: noelFloat 3.5s ease-in-out infinite;
         }
 
-        .halloween-pumpkin-right {
+        .noel-gift-right {
             right: 7px;
             bottom: 76px;
-            font-size: 27px;
-            animation: pumpkinFloat 3.4s ease-in-out infinite reverse;
+            font-size: 29px;
+            animation: noelFloat 3.5s ease-in-out infinite reverse;
         }
 
-        @keyframes pumpkinFloat {
+        .noel-cane-left {
+            left: 5px;
+            top: 8px;
+            font-size: 34px;
+            transform: rotate(-12deg);
+        }
+
+        .noel-ball-right {
+            right: 7px;
+            top: 8px;
+            font-size: 32px;
+            transform: rotate(9deg);
+        }
+
+        @keyframes noelFloat {
             0%, 100% { transform: translateY(0) rotate(-3deg); }
             50% { transform: translateY(-7px) rotate(4deg); }
         }
 
-        .halloween-web-left,
-        .halloween-web-right {
-            top: 0;
-            font-size: 42px;
-            opacity: 0.70;
-        }
-        .halloween-web-left { left: -6px; transform: rotate(-10deg); }
-        .halloween-web-right { right: -6px; transform: scaleX(-1) rotate(-10deg); }
-
-        /* Chauves-souris discrètes qui traversent l'écran */
-        .halloween-bat {
+        /* Neige légère */
+        .snowflake {
             position: fixed;
-            left: -45px;
+            top: -30px;
             z-index: 58;
             pointer-events: none;
-            font-size: 21px;
-            opacity: 0;
-            filter: drop-shadow(0 2px 4px rgba(0,0,0,.7));
-            animation: batFly 12s linear infinite;
-        }
-        .halloween-bat.bat-1 { top: 17%; animation-delay: 0s; }
-        .halloween-bat.bat-2 { top: 31%; animation-delay: 4.2s; font-size: 17px; }
-        .halloween-bat.bat-3 { top: 54%; animation-delay: 8s; font-size: 19px; }
-
-        @keyframes batFly {
-            0% { transform: translateX(-50px) translateY(0) rotate(-8deg); opacity: 0; }
-            8% { opacity: .72; }
-            35% { transform: translateX(38vw) translateY(-18px) rotate(7deg); }
-            65% { transform: translateX(72vw) translateY(16px) rotate(-5deg); opacity: .72; }
-            100% { transform: translateX(calc(100vw + 100px)) translateY(-10px) rotate(8deg); opacity: 0; }
+            user-select: none;
+            color: rgba(255,255,255,.92);
+            text-shadow: 0 0 7px rgba(255,255,255,.65);
+            animation-name: snowfall;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
         }
 
-        /* Petites touches orange sur les éléments clés, sans refaire tout le thème */
+        .snowflake:nth-of-type(1)  { left: 4%;  font-size: 13px; animation-duration: 10s; animation-delay: -2s; }
+        .snowflake:nth-of-type(2)  { left: 13%; font-size: 18px; animation-duration: 13s; animation-delay: -7s; }
+        .snowflake:nth-of-type(3)  { left: 23%; font-size: 11px; animation-duration: 9s;  animation-delay: -4s; }
+        .snowflake:nth-of-type(4)  { left: 32%; font-size: 16px; animation-duration: 12s; animation-delay: -9s; }
+        .snowflake:nth-of-type(5)  { left: 42%; font-size: 12px; animation-duration: 11s; animation-delay: -5s; }
+        .snowflake:nth-of-type(6)  { left: 51%; font-size: 17px; animation-duration: 14s; animation-delay: -11s; }
+        .snowflake:nth-of-type(7)  { left: 61%; font-size: 10px; animation-duration: 9s;  animation-delay: -3s; }
+        .snowflake:nth-of-type(8)  { left: 69%; font-size: 15px; animation-duration: 12s; animation-delay: -8s; }
+        .snowflake:nth-of-type(9)  { left: 77%; font-size: 12px; animation-duration: 10s; animation-delay: -6s; }
+        .snowflake:nth-of-type(10) { left: 84%; font-size: 18px; animation-duration: 14s; animation-delay: -10s; }
+        .snowflake:nth-of-type(11) { left: 91%; font-size: 11px; animation-duration: 11s; animation-delay: -1s; }
+        .snowflake:nth-of-type(12) { left: 97%; font-size: 14px; animation-duration: 13s; animation-delay: -8s; }
+
+        @keyframes snowfall {
+            0%   { transform: translate3d(0, -30px, 0) rotate(0deg); opacity: 0; }
+            8%   { opacity: .9; }
+            50%  { transform: translate3d(22px, 50vh, 0) rotate(180deg); }
+            92%  { opacity: .85; }
+            100% { transform: translate3d(-12px, 105vh, 0) rotate(360deg); opacity: 0; }
+        }
+
+        /* Touches Noël sur les éléments principaux */
         #page-home .home-header {
-            box-shadow: inset 0 -1px 0 rgba(255,122,0,.22);
+            background: linear-gradient(180deg, rgba(13,92,59,.48), rgba(185,28,44,.12), transparent);
+            box-shadow: inset 0 -1px 0 rgba(243,207,114,.24);
+        }
+
+        .home-logo {
+            box-shadow: 0 0 12px 2px rgba(243,207,114,.58), 0 0 20px rgba(13,92,59,.28);
         }
 
         #page-home .cart-button,
         .nav-item.active {
-            box-shadow: 0 0 10px rgba(255,122,0,.38), 0 0 14px rgba(209,0,105,.28);
+            box-shadow: 0 0 10px rgba(185,28,44,.38), 0 0 15px rgba(243,207,114,.25);
         }
 
-        .category-card img,
         .product-card {
+            background: linear-gradient(145deg, rgba(13,92,59,.90), rgba(185,28,44,.78));
+            border-color: rgba(243,207,114,.62);
+            box-shadow: 0 4px 16px rgba(0,0,0,.30), 0 0 10px rgba(243,207,114,.10);
             transition: transform .2s ease, box-shadow .25s ease, border-color .25s ease;
-        }
-
-        .product-card {
-            box-shadow: 0 4px 16px rgba(0,0,0,.28), 0 0 9px rgba(255,122,0,.10);
         }
 
         .product-card:active {
             transform: scale(.985);
-            border-color: rgba(255,122,0,.78);
-            box-shadow: 0 0 15px rgba(255,122,0,.26), 0 4px 16px rgba(0,0,0,.35);
+            border-color: rgba(243,207,114,.95);
+            box-shadow: 0 0 16px rgba(243,207,114,.28), 0 4px 16px rgba(0,0,0,.35);
         }
 
-        /* Accessibilité : coupe les animations si le téléphone le demande */
+        .tarif-item {
+            background: linear-gradient(180deg, rgba(13,92,59,.78), rgba(185,28,44,.72));
+            border-color: rgba(243,207,114,.58);
+        }
+
+        .main-action-btn {
+            background: linear-gradient(90deg, #9f1726, #0d5c3b);
+            border: 1px solid rgba(243,207,114,.55);
+            box-shadow: 0 0 10px rgba(243,207,114,.14);
+        }
+
+        .top-marquee {
+            background: linear-gradient(90deg, rgba(13,92,59,.90), rgba(185,28,44,.88), rgba(13,92,59,.90));
+            color: #fff7da;
+        }
+
+        /* Accessibilité */
         @media (prefers-reduced-motion: reduce) {
-            .halloween-banner,
-            .halloween-decor,
-            .halloween-bat { animation: none !important; }
-            .halloween-bat { display: none; }
+            .noel-banner,
+            .noel-decor,
+            .snowflake { animation: none !important; }
+            .snowflake { display: none; }
         }
 
-    </style>
+</style>
 </head>
 
 <body>
-    <!-- 🎃 Décoration Halloween 2026 -->
-    <div class="halloween-decor halloween-web-left">🕸️</div>
-    <div class="halloween-decor halloween-web-right">🕸️</div>
-    <div class="halloween-decor halloween-pumpkin-left">🎃</div>
-    <div class="halloween-decor halloween-pumpkin-right">🎃</div>
-    <div class="halloween-bat bat-1">🦇</div>
-    <div class="halloween-bat bat-2">🦇</div>
-    <div class="halloween-bat bat-3">🦇</div>
-    <div id="page-contact" class="page">
+    <!-- 🎄 Décoration Noël 2026 -->
+    <div class="noel-decor noel-cane-left">🍭</div>
+    <div class="noel-decor noel-ball-right">🎄</div>
+    <div class="noel-decor noel-tree-left">🎄</div>
+    <div class="noel-decor noel-gift-right">🎁</div>
+
+    <div class="snowflake">❄</div>
+    <div class="snowflake">✦</div>
+    <div class="snowflake">❄</div>
+    <div class="snowflake">✧</div>
+    <div class="snowflake">❄</div>
+    <div class="snowflake">✦</div>
+    <div class="snowflake">❄</div>
+    <div class="snowflake">✧</div>
+    <div class="snowflake">❄</div>
+    <div class="snowflake">✦</div>
+    <div class="snowflake">❄</div>
+    <div class="snowflake">✧</div>
+<div id="page-contact" class="page">
         <div class="page-content">
             <img src="LogoReel.png" alt="Logo" class="contact-logo">
             <div class="contact-card">
@@ -1405,7 +1462,7 @@
 
             </div>
         </div>
-        <div class="halloween-banner">🎃 HALLOWEEN EDITION • PISTACHIO 🦇</div>
+        <div class="noel-banner">🎄 NOËL CHEZ PISTACHIO • ÉDITION FESTIVE 🎁</div>
         <div class="home-header">
             <img src="LogoReel2.png" alt="Logo" class="home-logo">
             <button class="cart-button" id="home-cart-button">

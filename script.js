@@ -3,8 +3,8 @@ document.addEventListener('DOMContentLoaded', function () {
     const tg = window.Telegram.WebApp;
     tg.ready();
     tg.expand();
-    tg.setHeaderColor('#241226'); // 🎃 Halloween : violet nuit
-    tg.setBackgroundColor('#140c16'); // 🎃 Halloween : fond sombre
+    tg.setHeaderColor('#0d5c3b'); // 🎄 Noël : vert sapin
+    tg.setBackgroundColor('#082f24'); // 🎄 Noël : fond vert profond
 
     const progressBar = document.getElementById("myBar");
     const loader = document.getElementById("page-loader");
