@@ -1179,7 +1179,91 @@
             .snowflake { display: none; }
         }
 
-</style>
+
+        /* ==========================================================
+           🎄 PROMO NOËL — PURPLE ICE CREAM LEMON CHERRY GELATO
+           ========================================================== */
+        .product-noel-promo-banner {
+            width: min(92%, 430px);
+            box-sizing: border-box;
+            margin: 18px auto 4px;
+            padding: 11px 14px;
+            text-align: center;
+            border-radius: 14px;
+            font-weight: 800;
+            letter-spacing: 0.7px;
+            color: #fff8df;
+            background: linear-gradient(105deg, rgba(13,92,59,.96), rgba(185,28,44,.95));
+            border: 1px solid rgba(243,207,114,.9);
+            box-shadow: 0 0 15px rgba(243,207,114,.25);
+        }
+
+        .tarif-item-promo-noel {
+            position: relative;
+            border: 1px solid rgba(243,207,114,.9) !important;
+            background: linear-gradient(180deg, rgba(13,92,59,.92), rgba(185,28,44,.82)) !important;
+            box-shadow: 0 0 13px rgba(243,207,114,.18);
+        }
+
+        .tarif-item-promo-noel::before {
+            content: "PROMO";
+            position: absolute;
+            top: -9px;
+            right: -5px;
+            padding: 3px 7px;
+            border-radius: 8px;
+            background: #f3cf72;
+            color: #401b11;
+            font-size: 0.62rem;
+            font-weight: 900;
+            letter-spacing: .5px;
+            box-shadow: 0 2px 6px rgba(0,0,0,.32);
+        }
+
+        .tarif-old-price {
+            margin-top: 5px;
+            color: rgba(255,255,255,.62);
+            font-size: 0.88rem;
+            text-decoration: line-through;
+            text-decoration-thickness: 2px;
+            text-decoration-color: #ff6b6b;
+        }
+
+        .tarif-promo-price {
+            color: #fff4bd !important;
+            font-size: 1.15em;
+            font-weight: 900;
+            border-bottom-color: rgba(243,207,114,.45) !important;
+        }
+
+        .santa-price {
+            display: inline-block;
+            margin-left: 2px;
+        }
+
+        .product-card .price:has(.product-card-old-price) {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 7px;
+            flex-wrap: wrap;
+        }
+
+        .product-card-old-price {
+            color: rgba(255,255,255,.55);
+            text-decoration: line-through;
+            text-decoration-thickness: 2px;
+            text-decoration-color: #ff6b6b;
+            font-size: .82em;
+        }
+
+        .product-card-promo-price {
+            color: #ffe79a;
+            font-weight: 900;
+            text-shadow: 0 0 7px rgba(243,207,114,.22);
+        }
+
+    </style>
 </head>
 
 <body>

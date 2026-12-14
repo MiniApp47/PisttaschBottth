@@ -1554,6 +1554,65 @@ Une matière bien travaillée, sèche au toucher mais avec ce côté crémeux qu
                     badgeText: 'Saison 2026',
                     products: [
                         {
+                            id: '🍨 PURPLE ICE CREAM LEMON CHERRY GELATO 🍋🍒',
+                            flag: '🇲🇦',
+                            name: '🍨 PURPLE ICE CREAM LEMON CHERRY GELATO 🍋🍒',
+                            farm: 'PISTACHIO.420 🟣🧬',
+                            promoEligible: true,
+                            type: 'STATIC MOROCCO 🇲🇦',
+                            image: 'ProductPIC.jpg',
+                            images: ['ProductPIC1.jpg'],
+                            video: 'VideoPIC.mp4',
+                            description: `🧬🟣 NEW DROP — PISTACHIO.420 🟣🧬
+
+🧤 STATIC SIFT 🧤
+🍨 PURPLE ICE CREAM LEMON CHERRY GELATO 🍋🍒
+
+━━━━━━━━━━━━━━━━━━
+
+🍒🍋 PROFIL AROMATIQUE
+
+Un univers aromatique entre fraîcheur acidulée, nuances fruitées et douceur crémeuse.
+
+🍒 Cerise mûre et fruits rouges.
+🍋 Citron frais et zestes d’agrumes acidulés.
+🍨 Douceur crémeuse et nuances vanillées.
+🍇 Notes de fruits violets et légèrement sucrées.
+
+🧬 PROFIL TERPÉNIQUE POTENTIEL
+
+🍋 Limonène — Nuances citronnées et acidulées.
+
+🌿 Myrcène — Notes végétales, terreuses et fruitées.
+
+🍒 Caryophyllène — Nuances épicées et boisées.
+
+💐 Linalol — Touches florales et délicates.
+
+🔎 TEXTURE & ASPECT
+
+La séparation électrostatique caractéristique du Static Sift vise à isoler les têtes de trichomes des matières végétales.
+
+💎 Finesse des particules.
+🔬 Concentration des trichomes.
+🧤 Texture et coloration variables selon le lot.
+🧬 Conservation du profil aromatique selon les conditions de préparation et de stockage.
+
+━━━━━━━━━━━━━━━━━━
+
+📋 Profil aromatique indicatif, inspiré du nom de la variété.
+
+💚 PISTACHIO.420 💚
+L’AMOUR DU GOÛT — SINCE 2019.`,
+                            promoLabel: '🎄 PROMO NOËL 🎅🏼',
+                            tarifs: [
+                                { weight: '5g', oldPrice: 80.00, price: 70.00 },
+                                { weight: '10g', oldPrice: 150.00, price: 120.00 },
+                                { weight: '25g', oldPrice: 300.00, price: 250.00 },
+                                { weight: '50g', oldPrice: 480.00, price: 400.00 },
+                            ]
+                        },
+                        {
                             id: '🍇⛽️ GRAPPE GAS ⛽️🍇',
                             flag: '🇲🇦',
                             name: '🍇⛽️ GRAPPE GAS ⛽️🍇',
@@ -3138,7 +3197,12 @@ function renderProductListSimple(categoryId) {
             <div class="info">
                 <div class="name">${product.name} ${flagHTML}</div>
                 <div class="farm">${product.farm}</div> 
-                <div class="price">${product.tarifs[0].price.toFixed(2)}€</div>
+                <div class="price">
+                        ${product.tarifs[0].oldPrice !== undefined
+                            ? `<span class="product-card-old-price">${product.tarifs[0].oldPrice.toFixed(2)}€</span>
+                               <span class="product-card-promo-price">${product.tarifs[0].price.toFixed(2)}€ 🎅🏼</span>`
+                            : `${product.tarifs[0].price.toFixed(2)}€`}
+                    </div>
             </div>
         `;
         productListContainer.appendChild(card);
@@ -3193,7 +3257,12 @@ function renderProductListSimple(categoryId) {
                 <div class="info">
                     <div class="name">${product.name} ${flagHTML}</div>
                     <div class="farm">${product.farm}</div>
-                    <div class="price">${product.tarifs[0].price.toFixed(2)}€</div>
+                    <div class="price">
+                        ${product.tarifs[0].oldPrice !== undefined
+                            ? `<span class="product-card-old-price">${product.tarifs[0].oldPrice.toFixed(2)}€</span>
+                               <span class="product-card-promo-price">${product.tarifs[0].price.toFixed(2)}€ 🎅🏼</span>`
+                            : `${product.tarifs[0].price.toFixed(2)}€`}
+                    </div>
                 </div>
             `;
             productListContainer.appendChild(card);
@@ -3356,10 +3425,14 @@ function renderProductListSimple(categoryId) {
         }
     
         let tarifsHTML = product.tarifs.map(tarif => `
-            <div class="tarif-item">
+            <div class="tarif-item ${tarif.oldPrice !== undefined ? 'tarif-item-promo-noel' : ''}">
                 <div class="box-tarif">
                     <div class="tarif-wieght">${tarif.weight}</div>
-                    <div class="tarif-price">${tarif.price.toFixed(2)}€</div>
+                    ${tarif.oldPrice !== undefined
+                        ? `<div class="tarif-old-price">${tarif.oldPrice.toFixed(2)}€</div>
+                           <div class="tarif-price tarif-promo-price">${tarif.price.toFixed(2)}€ <span class="santa-price">🎅🏼</span></div>`
+                        : `<div class="tarif-price">${tarif.price.toFixed(2)}€</div>`
+                    }
                 </div>
                 <button class="add-to-cart-btn" data-product-id="${product.id}" data-weight="${tarif.weight}" data-price="${tarif.price}">
                     <svg width="20" height="20"><use href="#icon-cart"/></svg>
@@ -3381,7 +3454,8 @@ function renderProductListSimple(categoryId) {
             <div class="farm">${product.farm}</div>
             ${packLinksHTML} ${descriptionHTML}
                         ${variantsHTML}
-            <h4 class="tarifs-title">💰 Tarifs disponibles :</h4>
+            ${product.promoLabel ? `<div class="product-noel-promo-banner">${product.promoLabel}</div>` : ''}
+            <h4 class="tarifs-title">${product.promoLabel ? '🎁 Tarifs Promo Noël :' : '💰 Tarifs disponibles :'}</h4>
             <div class="tarifs-grid-container">${tarifsHTML}</div>
         `;
     
