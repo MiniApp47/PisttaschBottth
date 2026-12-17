@@ -1554,6 +1554,55 @@ Une matière bien travaillée, sèche au toucher mais avec ce côté crémeux qu
                     badgeText: 'Saison 2026',
                     products: [
                         {
+                            id: 'TROPICANA CHERRY 🍒🌴',
+                            flag: '🇲🇦',
+                            name: 'TROPICANA CHERRY 🍒🌴',
+                            farm: '💎 THERPS INDUSTRY 💎',
+                            promoEligible: true,
+                            type: 'STATIC MOROCCO 🇲🇦',
+                            image: 'ProductTPC.jpg',
+                            images: ['ProductTPC1.jpg'],
+                            video: 'VideoTPC.mp4',
+                            description: `🌴🍒 PISTACHIO.420 — DOUBLE STATIC 🍒🌴
+
+🧬 Strain : TROPICANA CHERRY
+💎 Farmz : THERPSINDUSTRY
+🔬 Catégorie : Double Static
+
+🍒 PROFIL AROMATIQUE
+
+La Tropicana Cherry est généralement associée à un univers aromatique fruité et tropical :
+
+🍒 Notes de cerises mûres
+🍊 Nuances d’agrumes acidulés
+🌴 Touches de fruits exotiques
+🍬 Fond aromatique sucré
+
+🧬 PROFIL TERPÉNIQUE
+
+Limonène, myrcène et caryophyllène sont des terpènes susceptibles de contribuer à ce profil. Composition exacte à confirmer par analyse.
+
+🔎 TEXTURE & ASPECT
+
+🟤 Extérieur brillant et huileux
+🟡 Intérieur jaune doré
+🔬 Texture compacte
+
+⏳ CURING
+
+Maturation annoncée au rendez-vous 🍀
+
+💚 PISTACHIO.420
+👑 L’amour du goût.`,
+                            promoLabel: '🎄 PROMO NOËL 🎅🏼',
+                            tarifs: [
+                                { weight: '5g', price: 80.00 },
+                                { weight: '10g', price: 150.00 },
+                                { weight: '25g', oldPrice: 300.00, price: 270.00 },
+                                { weight: '50g', oldPrice: 480.00, price: 440.00 },
+                            ]
+                        },
+                        {
                             id: '🍨 PURPLE ICE CREAM LEMON CHERRY GELATO 🍋🍒',
                             flag: '🇲🇦',
                             name: '🍨 PURPLE ICE CREAM LEMON CHERRY GELATO 🍋🍒',
@@ -2393,6 +2442,54 @@ Un profil fruité et gourmand qui met en avant une explosion de notes sucrées, 
                     image: '',
                     badgeText: 'Classique',
                     products: [
+                         {
+                            id: '🧬 LEMON HAZE 🍋',
+                            flag: '🇪🇸',
+                            name: '🧬 LEMON HAZE 🍋',
+                            farm: 'PABLO 👑🍋',
+                            promoEligible: true,
+                            type: '💛🍯 JAUNE CRÉMEUX 🍯💛',
+                            image: 'ProductLH.jpg',
+                            images: ['ProductLH1.jpg'],
+                            video: 'VideoLH.mp4',
+                            description: `🍋👑 PISTACHIO.420 — PABLO 👑🍋
+
+🧽 Catégorie : Jaune mousseux
+🧬 Strain : LEMON HAZE
+
+🍋 PROFIL AROMATIQUE
+
+La Lemon Haze est généralement associée à une identité aromatique citronnée, fraîche et végétale.
+
+🍋 Notes de citron acidulé
+🍊 Nuances d’agrumes
+🌿 Fond végétal caractéristique de la Haze
+🍬 Légères touches sucrées
+
+🧬 PROFIL TERPÉNIQUE
+
+🍋 Limonène : notes citronnées
+🌲 Pinène : nuances boisées et végétales
+🌿 Terpinolène : caractère frais et herbacé
+
+Profil terpènique indicatif, à confirmer par analyse du lot.
+
+🔎 TEXTURE & ASPECT
+
+🟡 Couleur jaune doré
+🧽 Aspect mousseux et aéré
+🤏 Texture friable et granuleuse
+🔍 Structure visuellement homogène
+
+💚 PISTACHIO.420
+👑 L’amour du goût.`,
+                            tarifs: [
+                                { weight: '10g', price: 50.00 },
+                                { weight: '25g', price: 110.00 },
+                                { weight: '50g', price: 200.00 },
+                                { weight: '100g', price: 300.00 },
+                            ]
+                        },
                          {
                             id: '🍏🍌 APPLE BANANA 🍌🍏',
                             flag: '🇪🇸',
