@@ -291,6 +291,47 @@ document.addEventListener('DOMContentLoaded', function () {
                     badgeText: 'Wizard Trees & co',
                     products: [
                         {
+                            id: '🥭🌈 MANGO RUNTZ',
+                            flag: '🇺🇸',
+                            name: '🥭🌈 MANGO RUNTZ',
+                            farm: 'THE CALI CONNECTION 🇺🇸',
+                            promoEligible: false,
+                            type: 'CALI USA 🇺🇸',
+                            image: 'ProductMR.jpg',
+                            images:['ProductMR2.jpg'],
+                            video: 'VideoMR.mp4',
+                            description: `🥭🌈 MANGO RUNTZ — PISTACHIO.420 🌈🥭
+
+🇺🇸 Farmz : THE CALI CONNECTION
+
+💎 TRICHOMES & CRISTALLISATION 💎
+
+🔬 Une couverture de trichomes particulièrement visible sur la photographie, aussi bien en surface qu’au cœur de la fleur.
+
+❄️ Un aspect givré et cristallisé aux reflets blanchâtres et argentés.
+
+🍀 Une structure compacte aux nuances de vert clair et de vert olive.
+
+🍊 Des pistils cuivrés qui contrastent avec la couverture cristalline.
+
+🥭 PROFIL AROMATIQUE ATTENDU 🌈
+
+• Mangue tropicale 🥭
+• Notes fruitées et sucrées 🍬
+• Nuances gourmandes caractéristiques du profil Runtz 🌈
+
+📸 Description visuelle réalisée à partir de la photographie du lot. Le profil terpénique et la concentration en cannabinoïdes .
+
+💚 PISTACHIO.420 — L’amour du goût.`,
+                            tarifs: [
+                                { weight: '5g', price: 60.00 },
+                                { weight: '10g', price: 110.00 },
+                                { weight: '25g', price: 250.00 },
+                                { weight: '50g', price: 450.00 },
+                                { weight: '100g', price: 750.00 },
+                            ]
+                        },
+                        {
                             id: '🌈💛💚💜 CADILLAC RAINBOWS',
                             flag: '🇺🇸',
                             name: '🌈💛💚💜 CADILLAC RAINBOWS',
